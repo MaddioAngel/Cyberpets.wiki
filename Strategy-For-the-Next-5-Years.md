@@ -1,5 +1,9 @@
-Here at Cyberpets, we always looking forward, and prove that we have our five year plan. In the next five years, we plan to do a lot of innovative things that pushes the industry of tech and pet health to a new level. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. 
-We learned from *THIS STUDY*
+Here at Cyberpets, we're always looking forward and to prove that, we give you our five year plan. In the next five years, we plan to do a lot of innovative things that will push the industry of tech and pet health to new levels. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. We want to learn from our competitors' mistakes, avoid them and listen to our customers' concerns and advice on how to proceed on certain issues. We want to do all this while keeping customers privacy at the top of our priority so there will be no selling of peoples information without prior knowledge (i.e. opting in). <br> 
+
+We learned from *THESE STUDIES*
+
+https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6431339/ - Additive manufacturing to veterinary practice: recovery of bony defects after the osteosarcoma resection in canines
+
 
 # Year 1 ----- Understanding
 In the first year we planned to learn as much as possible from both the industry and from our future customers. 
