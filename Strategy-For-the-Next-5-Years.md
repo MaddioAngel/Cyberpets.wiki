@@ -1,14 +1,37 @@
 Here at Cyberpets, we always looking forward, and prove that we have our five year plan. In the next five years, we plan to do a lot of innovative things that pushes the industry of tech and pet health to a new level. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. 
 We learned from *THIS STUDY*
 
-Year 1 ----- Understanding
-In the first year we planned to learn as much as possible. 
+# Year 1 ----- Understanding
+In the first year we planned to learn as much as possible from both the industry and from our future customers. 
 
+## Objective: Understand customer needs and preferences in the pet health monitoring industry<br> 
+Key Results:
+* Conduct market research and gather feedback from at least 500 pet owners and 100 veterinary professionals on their needs and preferences for pet health monitoring within the next 6 months
+* Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
+* Develop and launch a new product feature or service that addresses one of the identified areas for improvement based on customer feedback within the next 9 months
+* Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on new product features or services within the next 12 months
+* Achieve a customer satisfaction rating of at least 4 out of 5 stars based on customer feedback surveys in the next 12 months.
 
-Year 2 ----- Development
+# Year 2 ----- Development
+Objective: Enhance the accuracy and functionality of our pet microchips
+Key Results:
 
-Year 3 ----- Growth
+Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
+Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
+Reduce the cost of production of each microchip by 15% through process optimization and sourcing efficiencies within the next 12 months
+Conduct user testing and receive positive feedback from at least 100 pet owners and 25 veterinary professionals on the new firmware within the next 12 months
+File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
 
-Year 4 ----- 
+# Year 3 ----- Growth <br> 
+## Objective: Increase market share in the pet health monitoring industry
+Key Results:
 
-Year 5 ----- Profit
+* Achieve a 25% increase in revenue from pet microchip sales in the next 12 months
+* Expand product line to include at least 2 new types of health monitoring devices within the next 2 years
+* Develop partnerships with 50 veterinary clinics and pet stores in the next 3 years
+* Achieve a customer satisfaction rating of at least 4.5 out of 5 stars based on customer feedback surveys in the next 6 months
+* Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
+
+# Year 4 ----- 
+
+# Year 5 ----- Profit
