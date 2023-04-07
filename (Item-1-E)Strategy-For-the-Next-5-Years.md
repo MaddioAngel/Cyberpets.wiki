@@ -1,4 +1,5 @@
-Here at Cyberpets, we're always looking forward and to prove that, we give you our five year plan. In the next five years, we plan to do a lot of innovative things that will push the industry of tech and pet health to new levels. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. We want to learn from our competitors' mistakes, avoid them and listen to our customers' concerns and advice on how to proceed on certain issues. We want to do all this while keeping customers privacy at the top of our priority so there will be no selling of peoples information without prior knowledge (i.e. opting in). <br> 
+Here at Cyberpets, we're always looking forward and to prove that, we give you our five year plan. In the next five years, we plan to do a lot of innovative things that will push the industry of tech and pet health to new levels. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. We want to learn from our competitors' mistakes, avoid them and listen to our customers' concerns and advise on how to proceed on certain issues. We want to do all this while keeping customers privacy at the top of our priority so there will be no selling of peoples information without prior knowledge (i.e. opting in). In our 5 year plan have one OKR for each year, one main concept for each year to achieve our vision of CyberPets.  
+ <br> 
 
 We learned from *THESE STUDIES*
 
@@ -22,24 +23,20 @@ Key Results:
 
 * Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
 * Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
-* Reduce the cost of production of each microchip by 15% through process optimization and sourcing efficiencies within the next 12 months
-* Conduct user testing and receive positive feedback from at least 100 pet owners and 25 veterinary professionals on the new firmware within the next 12 months
+* Conduct user testing and receive positive feedback from at least 375 pet owners and 75 veterinary professionals on the new firmware within the next 12 months
 * File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
 
 # Year 3 ----- Growth <br> 
 ## Objective: Increase market share in the pet health monitoring industry
 Key Results:
-
-* Achieve a 25% increase in revenue from pet microchip sales in the next 12 months
+* Achieve a customer satisfaction rating of at least 4.5 out of 5 stars based on customer feedback surveys in the next 6 months
 * Expand product line to include at least 2 new types of health monitoring devices within the next 2 years
 * Develop partnerships with 50 veterinary clinics and pet stores in the next 3 years
-* Achieve a customer satisfaction rating of at least 4.5 out of 5 stars based on customer feedback surveys in the next 6 months
 * Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 
 # Year 4 ----- Feedback<br> 
 ## Objective: Gather and implement customer feedback to improve product offerings
 Key Results:
-
 * Collect feedback from at least 500 pet owners and 100 veterinary professionals on CyberPets' existing product offerings within the next 6 months
 * Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 * Develop and implement a plan to address the identified areas for improvement in the product offerings within the next 3 months
@@ -49,9 +46,8 @@ Key Results:
 
 ## Objective: Increase profitability and cost efficiency
 Key Results:
-
 * Increase gross profit margin by 15% within the next 12 months by optimizing supply chain processes and reducing material costs
 * Decrease operating expenses by 10% within the next 12 months by identifying and eliminating non-essential costs and streamlining operations
-* Develop and launch a new product or service that generates at least 00,000 in additional revenue within the next 9 months
+* Develop and launch a new product or service that generates at least 100,000 in additional revenue within the next 9 months
 * Implement a pricing strategy that optimizes revenue and profit margins for each product within the next 6 months
 * Achieve a net profit margin of at least 10% within the next 12 months.
