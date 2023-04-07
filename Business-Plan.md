@@ -1,5 +1,10 @@
 # A. Company Name
+Welcome to CyberPets
+
+Intro to what we sell
+
 # B. Long-Term Vision Statement
+
 # C. External opportunities that exist 
 # D. Teams
 # E. Strategy
