@@ -11,6 +11,7 @@ Our main goal is to reach pets across the U.S. and in total assist over 1 millio
 The idea for a device to monitor pet health came from our own personal experiences as pet owners (and pet takers). As pet owners, we wanted to provide the best pet care we can possibly offer to our furry little friends. We wanted to create something that can not only help monitor the health of our pets but as well something that the 90.5 million families that own a pet in the U.S. could obtain and use. Thus, we concluded that an implanted chip that monitors your pet's health would work. It became even clearer, especially after the recent advancements in medical technology, that implanted chips are a more sophisticated, convenient, and completely harmless way to monitor your pet's health with the additional utilization of our mobile app. Ultimately, our goal for creating such a device is to improve the health and well-being for our and your little furry friends. In addition to the well-being of our pets, as pet owners, we wanted to provide them with a simple way for them to monitor their pet's health while as well providing the owner a sense of security and peace of mind.
 
 ## Purpose 
+At CyberPets, our purpose is to improve the lives of pets and their owners by providing innovative and reliable technology solutions that enhance pet healthcare and safety.
 
 ## Values
 
