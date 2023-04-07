@@ -37,5 +37,21 @@ Key Results:
 * Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 
 # Year 4 ----- Feedback<br> 
+## Objective: Gather and implement customer feedback to improve product offerings
+Key Results:
+
+* Collect feedback from at least 500 pet owners and 100 veterinary professionals on CyberPets' existing product offerings within the next 6 months
+* Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
+* Develop and implement a plan to address the identified areas for improvement in the product offerings within the next 3 months
+* Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on the new product features or services within the next 12 months
 
 # Year 5 ----- Profit
+
+## Objective: Increase profitability and cost efficiency
+Key Results:
+
+* Increase gross profit margin by 15% within the next 12 months by optimizing supply chain processes and reducing material costs
+* Decrease operating expenses by 10% within the next 12 months by identifying and eliminating non-essential costs and streamlining operations
+* Develop and launch a new product or service that generates at least 00,000 in additional revenue within the next 9 months
+* Implement a pricing strategy that optimizes revenue and profit margins for each product within the next 6 months
+* Achieve a net profit margin of at least 10% within the next 12 months.
