@@ -17,14 +17,14 @@ Key Results:
 * Achieve a customer satisfaction rating of at least 4 out of 5 stars based on customer feedback surveys in the next 12 months.
 
 # Year 2 ----- Development
-Objective: Enhance the accuracy and functionality of our pet microchips
+Objective: Enhance the accuracy and functionality of our pet microchips<br> 
 Key Results:
 
-Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
-Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
-Reduce the cost of production of each microchip by 15% through process optimization and sourcing efficiencies within the next 12 months
-Conduct user testing and receive positive feedback from at least 100 pet owners and 25 veterinary professionals on the new firmware within the next 12 months
-File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
+* Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
+* Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
+* Reduce the cost of production of each microchip by 15% through process optimization and sourcing efficiencies within the next 12 months
+* Conduct user testing and receive positive feedback from at least 100 pet owners and 25 veterinary professionals on the new firmware within the next 12 months
+* File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
 
 # Year 3 ----- Growth <br> 
 ## Objective: Increase market share in the pet health monitoring industry
