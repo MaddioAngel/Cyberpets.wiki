@@ -10,10 +10,10 @@ Here at Cyberpets, we're always looking forward and to prove that, we give you o
  <br> 
 
 
-# Year 1 ----- Understanding
+##Year 1 ----- Understanding
 In the first year we planned to learn as much as possible from both the industry and from our future customers. 
 
-## Objective: Understand customer needs and preferences in the pet health monitoring industry<br> 
+Objective: Understand customer needs and preferences in the pet health monitoring industry<br> 
 Key Results:
 * Conduct market research and gather feedback from at least 500 pet owners and 100 veterinary professionals on their needs and preferences for pet health monitoring within the next 6 months
 * Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
@@ -21,8 +21,8 @@ Key Results:
 * Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on new product features or services within the next 12 months
 * Achieve a customer satisfaction rating of at least 4 out of 5 stars based on customer feedback surveys in the next 12 months.
 
-# Year 2 ----- Development
-## Objective: Enhance the accuracy and functionality of our pet microchips<br> 
+## Year 2 ----- Development
+Objective: Enhance the accuracy and functionality of our pet microchips<br> 
 Key Results:
 
 * Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
@@ -30,25 +30,25 @@ Key Results:
 * Conduct user testing and receive positive feedback from at least 375 pet owners and 75 veterinary professionals on the new firmware within the next 12 months
 * File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
 
-# Year 3 ----- Growth <br> 
-## Objective: Increase market share in the pet health monitoring industry
+## Year 3 ----- Growth <br> 
+Objective: Increase market share in the pet health monitoring industry
 Key Results:
 * Achieve a customer satisfaction rating of at least 4.5 out of 5 stars based on customer feedback surveys in the next 6 months
 * Expand product line to include at least 2 new types of health monitoring devices within the next 2 years
 * Develop partnerships with 50 veterinary clinics and pet stores in the next 3 years
 * Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 
-# Year 4 ----- Feedback<br> 
-## Objective: Gather and implement customer feedback to improve product offerings
+## Year 4 ----- Feedback<br> 
+Objective: Gather and implement customer feedback to improve product offerings
 Key Results:
 * Collect feedback from at least 500 pet owners and 100 veterinary professionals on CyberPets' existing product offerings within the next 6 months
 * Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 * Develop and implement a plan to address the identified areas for improvement in the product offerings within the next 3 months
 * Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on the new product features or services within the next 12 months
 
-# Year 5 ----- Profit
+## Year 5 ----- Profit
 
-## Objective: Increase profitability and cost efficiency
+Objective: Increase profitability and cost efficiency
 Key Results:
 * Increase gross profit margin by 15% within the next 12 months by optimizing supply chain processes and reducing material costs
 * Decrease operating expenses by 10% within the next 12 months by identifying and eliminating non-essential costs and streamlining operations
