@@ -1,9 +1,8 @@
+As of 2023, we are the first company to try and bring health microchipping to everyones' pets, but it is already common place to microchip animals to track them. In [this case study](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6681022/) conducted by National Library of Medicine, it is the law in some places for a pet to be microchip so that if lost, they can be returned to their owners quickly, and we found that it was a no brainer for this technology to stay in our microchips as well. In addition, looking at the services provided by Embark dog DNA test kits, having a genetic health test be added to our software profile of the animal would help to increase confidence levels in our diagnostic software. As of 2023, we are the first company to try and bring health microchipping to everyones' pets, and we hope to learn from leaders in the pet health industry what is important provide to our customers. 
+
+
 Here at Cyberpets, we're always looking forward and to prove that, we give you our five year plan. In the next five years, we plan to do a lot of innovative things that will push the industry of tech and pet health to new levels. We focus here on innovation, finance, growth of adoption and ease-of-use of our products. We want to learn from our competitors' mistakes, avoid them and listen to our customers' concerns and advise on how to proceed on certain issues. We want to do all this while keeping customers privacy at the top of our priority so there will be no selling of peoples information without prior knowledge (i.e. opting in). In our 5 year plan have one OKR for each year, one main concept for each year to achieve our vision of CyberPets.  
  <br> 
-
-We learned from *THESE STUDIES*
-
-https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6431339/ - Additive manufacturing to veterinary practice: recovery of bony defects after the osteosarcoma resection in canines
 
 
 # Year 1 ----- Understanding
