@@ -14,6 +14,14 @@ The idea for a device to monitor pet health came from our own personal experienc
 At CyberPets, our purpose is to improve the lives of pets and their owners by providing innovative and reliable technology solutions that enhance pet healthcare and safety.
 
 ## Values
+At CyberPets, we are committed to upholding the following values in everything we do:
+
+* Innovation: We strive to constantly innovate and improve our technology solutions to provide the best possible care for pets.<br> 
+* Quality: We are committed to providing high-quality, reliable products that pet owners can trust.<br> 
+* Privacy: Data created by users should stay with the users<br> 
+* Compassion: We are passionate about animal welfare and are dedicated to improving the lives of pets and their owners.<br> 
+* Accountability: We take responsibility for our actions and hold ourselves accountable for delivering on our promises.<br> 
+* Customer focus: We put our customers first and are dedicated to providing exceptional service and support.<br> 
 
 ## Mission
 
