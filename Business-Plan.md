@@ -10,7 +10,7 @@ Here at Cyberpets, we're always looking forward and to prove that, we give you o
  <br> 
 
 
-##Year 1 ----- Understanding
+## Year 1 ----- Understanding
 In the first year we planned to learn as much as possible from both the industry and from our future customers. 
 
 Objective: Understand customer needs and preferences in the pet health monitoring industry<br> 
