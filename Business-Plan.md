@@ -3,4 +3,6 @@
 # C. External opportunities that exist 
 # D. Teams
 # E. Strategy
+
 # F. Slogan
+Going above and beyond for pets
