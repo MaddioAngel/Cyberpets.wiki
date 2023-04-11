@@ -1,1 +1,0 @@
-At CyberPets, our purpose is to improve the lives of pets and their owners by providing innovative and reliable technology solutions that enhance pet healthcare and safety. 
