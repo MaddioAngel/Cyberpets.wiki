@@ -17,11 +17,6 @@ Accepting personal responsibility for our actions and focusing on finding the pe
 Here at CyberPet, we love our furry friends so much that we want to ensure that they are healthy and happy. Our pets are part of the family and they should receive great care to live a long, happy life. Being pet owners, trust is essential to creating a strong bond with our pets, but it’s also important within our team. We fear underlying issues that may occur within a pet’s life. Working together as a team with the same passion will ensure that our product will work to the best of its ability.
 
 # C. Summary
-Diversify
-Advancement
-Group-thinking
-No I in Team
-Pushing forward together
-Leading edge
+Diversify, Advancement, Group-thinking, No I in Team, Pushing forward together, and Leading edge
 
 
