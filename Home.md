@@ -1,5 +1,2 @@
 # Welcome to the Cyberpets!
-
-## Slogan - Going above and beyond for pets
-
-### 
+Please select a link on the sidebar
