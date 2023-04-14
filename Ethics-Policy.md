@@ -1,4 +1,4 @@
-# A. Core Items
+# Core Items
 
 ## 1. Integrity and honesty
 CyberPet employees shall know it’s always best to be trustworthy and honest with all other employees and customers who use our product. We don't tolerate petty or malicious conduct as it can lead to termination.
