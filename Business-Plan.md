@@ -1,7 +1,7 @@
 # A. Company Name
 Welcome to CyberPets
 
-We are a company that wants to give users more access to track their pets' health. One of our most innovative products is our microchips that when implanted into a pet will allow you to track and monitor various key health-points like blood pressure, body temperature, Oxygen Intake. In addition, it can track activity, sleep cycles, and weight loss and gain. Along side the microchips, we have set of the art software that allows us to face the data collected off of the animal and give the user alerts based on user preference on the type of data they are looking for. 
+We are a company that wants to give users more access to track their pets' health. One of our most innovative products is our microchips that when implanted into a pet will allow you to track and monitor various key health-points like blood pressure, body temperature, Oxygen Intake. In addition, it can track activity, sleep cycles, and weight loss and gain. Along side the microchips, we have state of the art software that allows us to face the data collected off of the animal and give the user alerts based on user preference on the type of data they are looking for. 
 
 # B. Long-Term Vision Statement
 ## Goals
