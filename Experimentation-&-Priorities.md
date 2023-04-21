@@ -12,6 +12,22 @@ Experiment: Working with our audience, will increase our satisfactory ratings.
 * Data of specific trigger words in reviews could be “easy to use/navigate”, “happy with purchase”, or “app crashes often” 
 2. Collaborating with users to determine what future products with different pets they would like to see take place at Cyberpet
 * Hold surveys and questionnaires via app, website, and social media accounts every month per year 
+3. Search and develop the best means when it comes to sending data securely 
+
+
+Series of test to challenge Cyberpet’s ability to defend about external attacks and identity any vulnerabilities that could be exploited by attackers 
+Red Team penetrations tests like black box and white box testing 
+Chart Blue Team’s ability to fight cyber security attacks both externally and internally to further build on company’s ability to contain targeted attacks 
+Protect Cyberpet’s and user’s data and digital assets to prevent data theft and leaks
+Conduct annual cloud security audits internally as well from a third party to inspect the security controls in place 
+Prevent bugs and defects at the software’s design and architecture stages 
+Execute and track quality assurance tests to determine if the app and software can correctly function without lags and crashes
+Hold deals and opportunities to the developers of the tech and hacker community to see if they can discover and resolve bugs before yearly launches of Cyberpet
+Bug Bounty Programs online and at conferences that gives recognition and compensation for reporting bugs, especially those pertaining to security exploits and vulnerabilities
+Scan for security weaknesses in computers, networks, and in other equipment in the ecosystem 
+Vulnerability scanning and assessments to target specific areas of improvement 
+Internal scans will include the statistics of staff members properly implementing security measures and permissions 
+
 
 
 ### ORK 2: Enhance the accuracy and functionality of our pet microchips<br> 
@@ -61,3 +77,5 @@ Experiment: Working with our audience, will increase our satisfactory ratings.
 ## Priorities
 
 Our priorities are going to be focused on one year at a time. 
+
+Security is 
