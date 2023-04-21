@@ -1,1 +1,1 @@
-Video goes here
+Here is a video of us going through the GitHub wiki
