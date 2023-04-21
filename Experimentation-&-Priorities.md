@@ -3,9 +3,7 @@
 To show how invested into the future, here are our plans to make our ORK ours happen using experiments. 
 
 ## Experimentation
-
-###  Year 1 ----- Understanding
-ORK 1: Understand customer needs and preferences in the pet health monitoring industry<br> 
+### ORK 1: Understand customer needs and preferences in the pet health monitoring industry<br> 
 
 Feature: Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on new product features or services within the next 12 months
 Experiment: Working with our audience, will increase our satisfactory ratings. 
@@ -16,8 +14,7 @@ Experiment: Working with our audience, will increase our satisfactory ratings.
 * Hold surveys and questionnaires via app, website, and social media accounts every month per year 
 
 
-### Year 2 ----- Development
-ORK 2: Enhance the accuracy and functionality of our pet microchips<br> 
+### ORK 2: Enhance the accuracy and functionality of our pet microchips<br> 
 
 1. Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
 * Conduct beta testing on both platforms (iPhone and Android) for x amount of weeks with x amount of beta testers who will use the app and its functionality and overall user experience. 
@@ -30,9 +27,7 @@ ORK 2: Enhance the accuracy and functionality of our pet microchips<br>
 * Conduct user testing and receive positive feedback from at least 375 pet owners and 75 veterinary professionals on the new firmware within the next 12 months
 * File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
 
-
-### Year 3 ----- Growth <br> 
-ORK 3: Increase market share In the pet health monitoring industry
+### ORK 3: Increase market share In the pet health monitoring industry
 
 1. Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 * Increase the amount of social media presents to see how much our sales go up
@@ -45,8 +40,7 @@ ORK 3: Increase market share In the pet health monitoring industry
 * Then look at the data and see if there was an increase
 
 
-### Year 4 ----- Feedback<br> 
-ORK 4: Gather and implement customer feedback to improve product offerings
+### ORK 4: Gather and implement customer feedback to improve product offerings
 
 1. Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 * Run user testing “in the app”, about one of the key features (interpreting the data page of the app) we want to know what we are lacking, what needs to be improved, and what we are doing right
@@ -54,9 +48,7 @@ ORK 4: Gather and implement customer feedback to improve product offerings
 * Recruitment - through our app, social media channels and in fliers at our participating vets
 * Informed Consent - before taking the experiment quiz, user must watch short video explaining what (requires )
 
-
-### Year 5 ----- Profit
-ORK 5: Increase profitability and cost efficiency
+### ORK 5: Increase profitability and cost efficiency
 
 1. Increase gross profit margin by 15% within the next 12 months by optimizing supply chain processes and reducing material costs
 * Test new features behind paywall (testing the challenge mode for movement)
@@ -64,7 +56,6 @@ ORK 5: Increase profitability and cost efficiency
 * See if the amount of people buying the product are buying it for the new features
 * Do weekly challenge and make the first one for a cash prize of some sort and see if that gets more people to join
 	
-
 
 
 ## Priorities
