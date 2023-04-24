@@ -12,9 +12,7 @@ Experiment: Working with our audience, will increase our satisfactory ratings.
 * Data of specific trigger words in reviews could be “easy to use/navigate”, “happy with purchase”, or “app crashes often” 
 2. Collaborating with users to determine what future products with different pets they would like to see take place at Cyberpet
 * Hold surveys and questionnaires via app, website, and social media accounts every month per year 
-3. Search and develop the best means when it comes to sending data securely 
-
-4. Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
+3. Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
 * Series of test to challenge Cyberpet’s ability to defend about external attacks and identity any vulnerabilities that could be exploited by attackers 
 * Red Team penetrations tests using black box and/or white box testing 
 * Chart Blue Team’s ability to fight cyber security attacks both externally and internally to further build on company’s ability to contain targeted attacks 
