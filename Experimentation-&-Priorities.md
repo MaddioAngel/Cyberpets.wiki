@@ -1,6 +1,4 @@
-# Experimentation
-
-To show how invested into the future, here are our plans to make our ORK ours happen using experiments. 
+To show how invested into the future we are, here are our plans to make our ORK ours happen using experiments and which experiment is the one we test first. 
 
 ## Experimentation
 ### ORK 1: Understand customer needs and preferences in the pet health monitoring industry<br> 
