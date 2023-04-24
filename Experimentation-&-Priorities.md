@@ -1,4 +1,4 @@
-# Experimentation & Priorities
+# Experimentation
 
 To show how invested into the future, here are our plans to make our ORK ours happen using experiments. 
 
