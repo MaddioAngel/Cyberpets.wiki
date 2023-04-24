@@ -74,7 +74,7 @@ OKR 1: Understand customer needs and preferences in the pet health monitoring in
 * Develop and launch a new product feature or service that addresses one of the identified areas for improvement based on customer feedback within the next 9 months
 * Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on new product features or services within the next 12 months
 * Achieve a customer satisfaction rating of at least 4 out of 5 stars based on customer feedback surveys in the next 12 months.
-* Search and develop the best means when it comes to sending data securely 
+* Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
 
 ## Year 2 ----- Development
 OKR 2: Enhance the accuracy and functionality of our pet microchips<br> 
