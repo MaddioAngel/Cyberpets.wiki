@@ -28,17 +28,18 @@ Our mission at CyberPets is to provide the most advanced technology solutions fo
 
 # C. External opportunities that exist 
 
-Co-marketing with pet companies like PetSmart, Petco and Chewy so that they can sell our product while consumers pair it up with other pet needs that these companies sell. An example would be a customer buying our product while pairing it up with a brand of food. Our product would give results about the pets health after they consumed the food to ensure the pet owner that the food is healthy or not. <br>
-Chewy: https://www.chewy.com/<br>
-Petco: https://www.petco.com/shop/en/petcostore<br>
-PetSmart: https://www.petsmart.com/<br>
-A co developing opportunity would be with Apple in terms of an app on people’s Apple Watches or a type of Pet watch. While a consumer is doing a jog with their pet, they can check not only their heartbeats and miles they’ve run but also their pet’s heartbeat and breathing status. <br>
-Apple (Apple Watch Page): https://www.apple.com/watch/<br>
-Funding opportunities with VCs like Slow Ventures, Alumni Ventures, and Techstars. Slow Ventures would be interested in our startup, because they have invested in other pet tech companies in the past with one being a specific app that focused on collar activity and tracking which is what CyberPet is trying to do. Alumni Ventures would be interested in our startup, because they have worked with a developer that had a device designed to scan the body of animals which is what CyberPet is trying to do in order to give pet owners an analysis on their pet’s body. TechStars would be interested in our startup, because they have invested in a nutrition program in the past where this program provides nutritional and personalized diet recommendations for pets. CyberPet wants to ensure that our pets get a healthy diet to keep them thriving for a long time. <br>
-VCs:<br>
-Slow Ventures - http://main.slow.co/about/<br>
-Alumni Ventures - https://www.av.vc/<br>
-Techstars - https://www.techstars.com/<br>
+<br>
+Cyberpet is always open to opportunities and possibilities outside of our company. We are looking to co-market with other products at companies like PetSmart, Petco, and Chewy. Since Cyberpet is able to deliver activity and sleep cycle information, our data would be fitting alongside products for crate training. Consumers of these products can track their pet’s daily progress with crate training and be given insight into their pet’s reaction. A better understanding of your pet’s emotional and physical feedback can aid in smoother training sessions.<br>
+Chewy: www.chewy.com Petco: www.petco.com PetSmart: www.petsmart.com/<br>
+<br>
+A co-developing opportunity we are looking into are FitBits and Apple watches for dogs and cats. The pet’s watch could be paired and synced with its owner’s Fitbit or Apple watch. Users can track their pets' daily steps, find their location whereabouts, or even share music between them and their pets.<br>
+Apple (Apple Watch Page): www.apple.com/watch Fitbit: www.fitbit.com/global/us/home<br>
+<br>
+To further expand Cyberpet, we are interested in funding opportunities with venture capitals like Slow Ventures, Alumni Ventures, and Techstars. Our pet health products would peak interest in these three venture capitals because they have all previously invested and worked with other pet tech companies. 
+
+Slow Ventures has invested in pet tech companies focused on pet collar activity and tracking, Alumni Ventures has worked with developers in designing a device to scan animals’ bodies, and Techstars has invested in a nutrition program based on personalized diet recommendations.<br>
+Slow Ventures: main.slow.co/about Alumni Ventures: www.av.vc Techstars: www.techstars.com/<br>
+<br>
 A special conference to present this to is the Global Pet Expo as they connect top manufacturers and experts with opportunities to present new products that will benefit the pet care community. CyberPet would benefit from this as we’re all about making sure our pets are safe and get the highest quality of life they deserve and the people at this expo would agree and likely be interested in our product.<br>
 Special Conference - Global Pet Expo : https://www.globalpetexpo.org/<br>
 
