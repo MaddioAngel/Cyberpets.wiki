@@ -72,6 +72,4 @@ Experiment: Working with our audience, will increase our satisfactory ratings.
 
 # Priorities
 
-Our priorities are going to be focused on one year at a time. 
-
-Security is 
+Our priorities are going to be focused on one year at a time, so the OKR we are going to be focusing on is in our year of Understanding: Understand customer needs and preferences in the pet health monitoring industry. On top of understanding the pet microchip industry, we feel that it's most important to also understand how to keep this information. We collect on our customers safe,. Therefore also understanding the the different types of security methods needed to keep our customers did a safe is the first goal we place on tackling. 
