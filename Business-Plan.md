@@ -27,21 +27,18 @@ At CyberPets, we are committed to upholding the following values in everything w
 Our mission at CyberPets is to provide the most advanced technology solutions for pet healthcare and safety, with a focus on quality, innovation, and compassion. We are committed to improving the lives of pets and their owners by delivering reliable and effective products that meet their unique needs.
 
 # C. External opportunities that exist 
-
 <br>
 Cyberpet is always open to opportunities and possibilities outside of our company. We are looking to co-market with other products at companies like PetSmart, Petco, and Chewy. Since Cyberpet is able to deliver activity and sleep cycle information, our data would be fitting alongside products for crate training. Consumers of these products can track their pet’s daily progress with crate training and be given insight into their pet’s reaction. A better understanding of your pet’s emotional and physical feedback can aid in smoother training sessions.<br>
-Chewy: www.chewy.com Petco: www.petco.com PetSmart: www.petsmart.com/<br>
+Chewy: www.chewy.com ---- Petco: www.petco.com ---- PetSmart: www.petsmart.com<br>
 <br>
 A co-developing opportunity we are looking into are FitBits and Apple watches for dogs and cats. The pet’s watch could be paired and synced with its owner’s Fitbit or Apple watch. Users can track their pets' daily steps, find their location whereabouts, or even share music between them and their pets.<br>
-Apple (Apple Watch Page): www.apple.com/watch Fitbit: www.fitbit.com/global/us/home<br>
+Apple (Apple Watch Page): www.apple.com/watch ---- Fitbit: www.fitbit.com/global/us/home<br>
 <br>
-To further expand Cyberpet, we are interested in funding opportunities with venture capitals like Slow Ventures, Alumni Ventures, and Techstars. Our pet health products would peak interest in these three venture capitals because they have all previously invested and worked with other pet tech companies. 
-
-Slow Ventures has invested in pet tech companies focused on pet collar activity and tracking, Alumni Ventures has worked with developers in designing a device to scan animals’ bodies, and Techstars has invested in a nutrition program based on personalized diet recommendations.<br>
-Slow Ventures: main.slow.co/about Alumni Ventures: www.av.vc Techstars: www.techstars.com/<br>
+To further expand Cyberpet, we are interested in funding opportunities with venture capitals like Slow Ventures, Alumni Ventures, and Techstars. Our pet health products would peak interest in these three venture capitals because they have all previously invested and worked with other pet tech companies. Slow Ventures has invested in pet tech companies focused on pet collar activity and tracking, Alumni Ventures has worked with developers in designing a device to scan animals’ bodies, and Techstars has invested in a nutrition program based on personalized diet recommendations.<br>
+Slow Ventures: main.slow.co/about ---- Alumni Ventures: www.av.vc ---- Techstars: www.techstars.com<br>
 <br>
-A special conference to present this to is the Global Pet Expo as they connect top manufacturers and experts with opportunities to present new products that will benefit the pet care community. CyberPet would benefit from this as we’re all about making sure our pets are safe and get the highest quality of life they deserve and the people at this expo would agree and likely be interested in our product.<br>
-Special Conference - Global Pet Expo : https://www.globalpetexpo.org/<br>
+Cyberpet is constantly looking to promote our products and we aim to do so by attending different conferences. Veterinary Meeting and Expo (VMX) is the industry’s largest veterinary marketplace gathering global leaders in veterinary medicine to share knowledge and high-class pet care. Global Pet Expo is another special conference where they connect top manufacturers and experts with opportunities to present new products that will benefit the pet care community. CyberPet would benefit from attending these two conferences because we are a pet software company on a journey of providing high-quality pet care and data.<br>
+Global Pet Expo: www.globalpetexpo.org ---- Veterinary Meeting & Expo: navc.com/vmx<br>
 
 # D. Teams
 ## CEO - Jenny Quyen Nguyen
