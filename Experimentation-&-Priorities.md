@@ -40,7 +40,7 @@ Key result for our experiment: Analyze customer feedback to identify the top 3 a
 Run user testing “in the app”, about one of the key features, interpreting the data pages of the app. We want to know what we are lacking, what needs to be improved, and what we are doing right. Additionally, we hope to receive positive feedback on aspects of the feature that are working well and are appreciated by users.
 
 * Using our beta program, have these users take a series of questionnaires on the app. 
-* The questionnaires will not be like normal one with a text box, but rather an iterative journey through the different pages on the app. 
+* The questionnaires will be unique in that it takes them on an iterative journey through the different pages on the app. 
 * The first few questions will be personal, like what type of device they are using and what type of animal/microchip they own. This way we can rule out parts of the website that they wouldn’t have been using or rarely use. Ask them how they feel about those parts and if they would prefer more development in parts of the app they do visit. 
 * Ask them if there was a time when they have experienced a crash or a laggy page and where and what they were doing at the time. 
 * Finally, ask for their favorite feature, their least used feature and what they would like to see added to the app experience. 
