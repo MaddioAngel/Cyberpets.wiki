@@ -37,7 +37,7 @@ Increase the amount of social media presents to see how much our sales go up
 
 Key result for our experiment: Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 
-Run user testing “in the app”, about one of the key features, interpreting the data pages of the app. We want to know what we are lacking, what needs to be improved, and what we are doing right. By conducting user testing of the interpreting data page feature in the app, we expect to identify areas that need improvement and receive feedback on how to make the feature more user-friendly and intuitive. Additionally, we hope to receive positive feedback on aspects of the feature that are working well and are appreciated by users.
+Run user testing “in the app”, about one of the key features, interpreting the data pages of the app. We want to know what we are lacking, what needs to be improved, and what we are doing right. Additionally, we hope to receive positive feedback on aspects of the feature that are working well and are appreciated by users.
 
 * Using our beta program, have these users take a series of questionnaires on the app. 
 * The questionnaires will not be like normal one with a text box, but rather an iterative journey through the different pages on the app. 
