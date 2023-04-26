@@ -1,4 +1,4 @@
-To show how invested into the future we are, here is our plans to make our ORKs happen using experiments. 
+To show how invested into the future we are, here are our plans to make our ORKs happen using experiments. 
 
 # Experimentation
 ## Year 1 OKR: Understanding - Understand specific customer needs and preferences for pet health monitoring services among users and professionals
