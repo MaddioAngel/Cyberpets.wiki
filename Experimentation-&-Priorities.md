@@ -59,4 +59,4 @@ Run an experiment to test people's willingness to pay a subscription fee vs one 
 
 
 # Priorities
-Our priorities are going to be focused on one year at a time, so the OKR we are going to be focusing on is in our year of Understanding: Understand customer needs and preferences in the pet health monitoring industry. On top of understanding the pet microchip industry, we feel that it's most important to also understand how to keep this information. We collect on our customers safe,. Therefore also understanding the the different types of security methods needed to keep our customers safe is the first goal we place on tackling. 
+Our priorities are going to be focused on one year at a time, so the OKR we are going to be focusing on is in our year of Understanding: Understand customer needs and preferences in the pet health monitoring industry. On top of understanding the pet microchip industry, we feel that it's most important to also understand how to keep this information on our customers safe. Therefore also understanding the the different types of security methods needed to keep our customers safe is the first goal we will be tackling. 
