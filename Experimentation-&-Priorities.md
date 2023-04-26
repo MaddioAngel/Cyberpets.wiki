@@ -17,7 +17,7 @@ People on the Red team will come from internal employees and outside developers 
 
 Key result for our experiment: Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
 
-* We will start by having two sets of groups (Group A and Group B) which will go through a series of hands-on experiences with both our software. The people from these groups will be employees working with the data and users opted into the beta testing of our products. 
+* We will start by having two sets of groups (Group A and Group B) which will go through a series of hands-on experiences with both our software. The people from these groups will be employees working with the data and users opted into beta testing our products. 
 * The experiment will be on data from two sources: our microchips and from medical grade vet equipment, and it is up to the groups to guess what type of animal they are viewing data for. 
 * The goal is see if the microchip data has the same or close predictions ability as the medical equipment. 
 
