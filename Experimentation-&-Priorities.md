@@ -1,75 +1,64 @@
-To show how invested into the future we are, here are our plans to make our ORK ours happen using experiments and which experiment is the one we test first. 
+To show how invested into the future we are, here are our plans to make our ORK ours happen using experiments. 
 
 # Experimentation
-## ORK 1: Understand customer needs and preferences in the pet health monitoring industry<br> 
+## Year 1 OKR: Understanding - Understand specific customer needs and preferences for pet health monitoring services among users and professionals
 
-Feature: Host at least 2 focus groups or feedback sessions with customers and stakeholders to gather additional insights and feedback on new product features or services within the next 12 months
-Experiment: Working with our audience, will increase our satisfactory ratings. 
-1. Key Result: Obtain market research pertaining to trends in satisfaction with purchase
-* Collect information on reviews with specific keywords from Amazon and other online markets 
-* Data of specific trigger words in reviews could be “easy to use/navigate”, “happy with purchase”, or “app crashes often” 
-2. Key Result: Collaborating with users to determine what future products with different pets they would like to see take place at Cyberpet
-* Hold surveys and questionnaires via app, website, and social media accounts every month per year 
-3. Key Result: Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
-* Series of test to challenge Cyberpet’s ability to defend about external attacks and identity any vulnerabilities that could be exploited by attackers 
-* Red Team penetrations tests using black box and/or white box testing 
-* Chart Blue Team’s ability to fight cyber security attacks both externally and internally to further build on company’s ability to contain targeted attacks 
-* Protect Cyberpet’s and user’s data and digital assets to prevent data theft and leaks
-* Conduct annual cloud security audits internally as well from a third party to inspect the security controls in place 
-* Prevent bugs and defects at the software’s design and architecture stages 
-* Execute and track quality assurance tests to determine if the app and software can correctly function without lags and crashes
-* Hold deals and opportunities to the developers of the tech and hacker community to see if they can discover and resolve bugs before yearly launches of Cyberpet
-* Bug Bounty Programs online and at conferences that gives recognition and compensation for reporting bugs, especially those pertaining to security exploits and vulnerabilities
-* Scan for security weaknesses in computers, networks, and in other equipment in the ecosystem 
-* Vulnerability scanning and assessments to target specific areas of improvement 
-* Internal scans will include the statistics of staff members properly implementing security measures and permissions 
+Key result for our experiment: Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
+
+We will run a series of tests to challenge Cyberpet’s ability to defend against external attacks and identify any vulnerabilities that could be exploited by attackers. Also prepare us for an organization that provides the security certification to run the final test at the end of the year. 
+* First experiment: Have a Red and Blue team which will be used to test the current status of our security system / privacy of our data
+* The Red Team will pretend to be attackers and use known attack methods to try and shut down or/and obtain data. 
+People on the Red team will come from internal employees and outside developers who are users in our bug bounty program. We will compensate any user for finding a bug/vulnerability/exploit. They will scan for security weaknesses in computers, networks, our app, microchips and in other equipment in the ecosystem. 
+* The Blue Team will be responsible for keeping track of the attacks work and coming up with solutions to address them. We will chart the Blue Team’s ability to fight cyber security attacks both externally and internally to further build on the company's ability to contain targeted attacks. Before the red is allowed to attack, every week a vulnerability scan and assessment screen is made so that the Blue team can fix any target attacks used that previous week. 
+* This process is repeated until our Red team runs out of types of attacks, or we reach a security accessibility threshold. 
 
 
+## Year 2 OKR: Development - Enhance the accuracy and functionality of our pet microchips 
 
-## ORK 2: Enhance the accuracy and functionality of our pet microchips<br> 
+Key result for our experiment: Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
 
-1. Key Result: Develop and test a new microchip firmware that provides real-time health monitoring data for pets within the next 6 months
-* Conduct beta testing on both platforms (iPhone and Android) for x amount of weeks with x amount of beta testers who will use the app and its functionality and overall user experience. 
-* At the end of every week out of x week, we collect feedback and identify areas for improvement for our app
-* Gain over satisfaction from the x number of beta testers
-* User rating for the app itself
+By conducting research on existing pet microchips to develop a strategic plan/blueprint for our microchips in order to “enhance the accuracy and functionality” of our pet microchips. 
 
-2. Key Result: Achieve a 20% increase in accuracy of health monitoring data collected from the microchips in the next 9 months
-* Blind test of the system to see if it can detect what animal a given data set is
-* Conduct user testing and receive positive feedback from at least 375 pet owners and 75 veterinary professionals on the new firmware within the next 12 months
-* File for and receive at least 2 new patents for proprietary microchip technology within the next 12 months.
+* We will start by having two sets of groups (group A and Group B) which will go through a series of hands-on experiences with both our hardware and software. The people from these groups will be both employees working with the data and users opted into the beta testing of our products. 
+* The experiment will be on data from two sources: our microchips and from medical grade vet equipment, and it is up to the groups to guess what type of animal they are viewing data 
+for. 
+* The goal is see if the microchip data has the same predictions ability of the animal as the medical equipment. 
 
-## ORK 3: Increase market share In the pet health monitoring industry
+## Year 3 OKR: Growth - Increase market share In the pet health monitoring industry
 
-1. Key Result: Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
-* Increase the amount of social media presents to see how much our sales go up
+Key result for our experiment: Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 
-* Get our current social media presents (how many people view our pages a day/week/month)
-* Then create a plan with the social media team (on the type of content to make and when to post, buy ad space on social media sites that pet people visit) 
-* Make some memes
-* Do this over a period of time (say 2 months)
-* Collect all the data
-* Then look at the data and see if there was an increase
+Increase the amount of social media presents to see how much our sales go up
+
+* Record our current social media presents on sites like twitter, instagram, reddit and trending social media platforms. Also grab what our current sales numbers are for the previous quarter was. 
+* Go to our social media team and create a campaign the targets pet lovers (like a tik tok video of our company and saving ducks from an oil spill or will an extremely old pet that survived an illness thanks to our microchip)
+* Buy ad space on social media sites that pet people visit, to showcase some of the cool and life saving features our microchips have
+* After the end of this quarter, take a look at the data and see if there was an increase in both our sales and our social following and if our experiment was successful
 
 
-## ORK 4: Gather and implement customer feedback to improve product offerings
+## Year 4 OKR: Feedback: Gather and implement customer feedback to improve product offerings
 
-1. Key Result: Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
-* Run user testing “in the app”, about one of the key features (interpreting the data page of the app) we want to know what we are lacking, what needs to be improved, and what we are doing right
-* Hypothesis: By conducting user testing of the interpreting data page feature in the app, we expect to identify areas that need improvement and receive feedback on how to make the feature more user-friendly and intuitive. Additionally, we hope to receive positive feedback on aspects of the feature that are working well and are appreciated by users.
-* Recruitment - through our app, social media channels and in fliers at our participating vets
-* Informed Consent - before taking the experiment quiz, user must watch short video explaining what (requires )
+Key result for our experiment: Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 
-## ORK 5: Increase profitability and cost efficiency
+Run user testing “in the app”, about one of the key features (interpreting the data page of the app). We want to know what we are lacking, what needs to be improved, and what we are doing right. By conducting user testing of the interpreting data page feature in the app, we expect to identify areas that need improvement and receive feedback on how to make the feature more user-friendly and intuitive. Additionally, we hope to receive positive feedback on aspects of the feature that are working well and are appreciated by users.
 
-1. Key Result: Increase gross profit margin by 15% within the next 12 months by optimizing supply chain processes and reducing material costs
-* Test new features behind paywall (testing the challenge mode for movement)
-* Check to see what the percentage of people will get the feature vs the negative feedback
-* See if the amount of people buying the product are buying it for the new features
-* Do weekly challenge and make the first one for a cash prize of some sort and see if that gets more people to join
-	
+* Using our beta program, have these users take a series of questionnaires on the app. 
+* The questionnaires will not be like normal one with a text box, but rather an iterative journey through the different pages on the app. 
+* The first few questions will be personal, like what type of device they are using and what type of animal/microchip they own. This way we can rule at parts of the website that they wouldn’t have been using or rarely use. Ask them how they feel about those parts and if they would prefer more development in parts of the app they do visit. 
+* Ask them if there was a time when they have experienced a crash or a laggy page and where and what they were doing at the time. 
+* Finally, ask for their favorite feature, their least used feature and what they would like to see added to the app experience. 
+
+## Year 5 OKR: Profit: Increase profitability and cost efficiency
+
+Key result for our experiment: Develop and launch a new product or service that generates at least 100,000 in additional revenue within the next 9 months
+
+Run an experiment to test people's willingness to pay a subscription fee vs one time payments for new features or for access to the beta program (new users, not veteran ones). For example, if we added fitness tracking and competitions for animals and their humans to our app, we could have two ways to buy this new feature. 
+
+* Start with the beta testers again, and see how they will react. These are most likely our company’s biggest fans and will let us know what our demographic of pet lovers will lean towards. 
+* Check to see what the percentage of people will get the feature vs the negative feedback that is being posted on social media sites. 
+
+* On top of the sales from the new content, there may be an increase in new adopters due to these new features. This metric should also be added into what we look at. 
 
 
 # Priorities
-
-Our priorities are going to be focused on one year at a time, so the OKR we are going to be focusing on is in our year of Understanding: Understand customer needs and preferences in the pet health monitoring industry. On top of understanding the pet microchip industry, we feel that it's most important to also understand how to keep this information. We collect on our customers safe,. Therefore also understanding the the different types of security methods needed to keep our customers did a safe is the first goal we place on tackling. 
+Our priorities are going to be focused on one year at a time, so the OKR we are going to be focusing on is in our year of Understanding: Understand customer needs and preferences in the pet health monitoring industry. On top of understanding the pet microchip industry, we feel that it's most important to also understand how to keep this information. We collect on our customers safe,. Therefore also understanding the the different types of security methods needed to keep our customers safe is the first goal we place on tackling. 
