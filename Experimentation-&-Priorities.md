@@ -34,7 +34,7 @@ Increase the amount of social media presents to see how much our sales go up
 * After the end of this quarter, take a look at the data and see if there was an increase in both our sales and our social following and if our experiment was successful
 
 
-## Year 4 OKR: Feedback: Gather and implement customer feedback to improve product offerings
+## Year 4 OKR: Feedback - Gather and implement customer feedback to improve product offerings
 
 Key result for our experiment: Analyze customer feedback to identify the top 3 areas for improvement in our current product offerings within the next 6 months
 
@@ -46,7 +46,7 @@ Run user testing “in the app”, about one of the key features (interpreting t
 * Ask them if there was a time when they have experienced a crash or a laggy page and where and what they were doing at the time. 
 * Finally, ask for their favorite feature, their least used feature and what they would like to see added to the app experience. 
 
-## Year 5 OKR: Profit: Increase profitability and cost efficiency
+## Year 5 OKR: Profit - Increase profitability and cost efficiency
 
 Key result for our experiment: Develop and launch a new product or service that generates at least 100,000 in additional revenue within the next 9 months
 
