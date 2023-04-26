@@ -29,7 +29,7 @@ Key result for our experiment: Increase brand awareness by 20% through targeted 
 Increase the amount of social media presents to see how much our sales go up
 
 * Record our current social media presents on sites like twitter, instagram, reddit and trending social media platforms. Also grab what our current sales numbers are for the previous quarter was. 
-* Go to our social media team and create a campaign the targets pet lovers (like a tik tok video of our company and saving ducks from an oil spill or will an extremely old pet that survived an illness thanks to our microchip)
+* Go to our social media team and create a campaign that targets pet lovers (like a tik tok video of our company and saving ducks from an oil spill or will an extremely old pet that survived an illness thanks to our microchip)
 * Buy ad space on social media sites that pet people visit, to showcase some of the cool and life saving features our microchips have
 * After the end of this quarter, take a look at the data and see if there was an increase in both our sales and our social following and if our experiment was successful
 
