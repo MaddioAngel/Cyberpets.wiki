@@ -6,7 +6,7 @@ To show how invested into the future we are, here are our plans to make our ORKs
 Key result for our experiment: Implement robust security measures to protect customer data and privacy and achieve a security certification from a reputable organization within the next 12 months.
 
 We will run a series of tests to challenge Cyberpet’s ability to defend against external attacks and identify any vulnerabilities that could be exploited by attackers. Also prepare us for an organization that provides the security certification that will be run later that year. 
-* First experiment: Have a Red and Blue team which will be used to test the current status of our security system / privacy of our data
+* Have a Red and Blue team which will be used to test the current status of our security system / privacy of our data
 * The Red Team will pretend to be attackers and use known attack methods to try and shut down or/and obtain data. 
 People on the Red team will come from internal employees and outside developers who are users in our bug bounty program. We will compensate any user for finding a bug/vulnerability/exploit. They will scan for security weaknesses in computers, networks, our app, microchips and in other equipment in the ecosystem. 
 * The Blue Team will be responsible for keeping track of the attacks and coming up with solutions to address them. We will chart the Blue Team’s ability to fight cyber security attacks both externally and internally to further build on the company's ability to contain targeted attacks. Before the Red is allowed to attack, every week a vulnerability scan is run and assessment screen is done so that the Blue team can fix any attacks used that previous week. 
