@@ -21,7 +21,7 @@ Key result for our experiment: Achieve a 20% increase in accuracy of health moni
 * The experiment will be on data from two sources: our microchips and from medical grade vet equipment, and it is up to the groups to guess what type of animal they are viewing data for. 
 * The goal is see if the microchip data has the same or close predictions ability as the medical equipment. 
 
-## Year 3 OKR: Growth - Increase market share In the pet health monitoring industry
+## Year 3 OKR: Growth - Increase market share in the pet health monitoring industry
 
 Key result for our experiment: Increase brand awareness by 20% through targeted marketing campaigns and social media outreach in the next year.
 
