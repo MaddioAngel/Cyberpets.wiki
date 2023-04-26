@@ -30,7 +30,7 @@ Increase the amount of social media presents to see how much our sales go up
 * Record our current social media presents on sites like twitter, instagram, reddit and trending social media platforms. Also grab what our current sales numbers are. 
 * Go to our social media team and create a campaign that targets pet lovers (like a tik tok video of our company saving ducks from an oil spill or will an extremely old pet that survived an illness thanks to our microchip)
 * Buy ad space on social media sites that pet people visit, to showcase some of the cool and life saving features our microchips have
-* After the end of this quarter, take a look at the data and see if there was an increase in both our sales and our social following and if our experiment was successful
+* After the end of this quarter, take a look at the data and see if there was an increase in both our sales and our social following
 
 
 ## Year 4 OKR: Feedback - Gather and implement customer feedback to improve product offerings
