@@ -9,7 +9,7 @@ We will run a series of tests to challenge Cyberpet’s ability to defend agains
 * First experiment: Have a Red and Blue team which will be used to test the current status of our security system / privacy of our data
 * The Red Team will pretend to be attackers and use known attack methods to try and shut down or/and obtain data. 
 People on the Red team will come from internal employees and outside developers who are users in our bug bounty program. We will compensate any user for finding a bug/vulnerability/exploit. They will scan for security weaknesses in computers, networks, our app, microchips and in other equipment in the ecosystem. 
-* The Blue Team will be responsible for keeping track of the attacks work and coming up with solutions to address them. We will chart the Blue Team’s ability to fight cyber security attacks both externally and internally to further build on the company's ability to contain targeted attacks. Before the red is allowed to attack, every week a vulnerability scan and assessment screen is made so that the Blue team can fix any target attacks used that previous week. 
+* The Blue Team will be responsible for keeping track of the attacks and coming up with solutions to address them. We will chart the Blue Team’s ability to fight cyber security attacks both externally and internally to further build on the company's ability to contain targeted attacks. Before the red is allowed to attack, every week a vulnerability scan and assessment screen is made so that the Blue team can fix any target attacks used that previous week. 
 * This process is repeated until our Red team runs out of types of attacks, or we reach a security accessibility threshold. 
 
 
